@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Tropical Island Life</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1a1a1a; --muted:#5c5c5c; --rule:#e3e3e3;
+    --accent:#0f8f80; --card:#f6f6f7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121214; --fg:#eaeaec; --muted:#a0a0a8; --rule:#2c2c31;
+           --accent:#4fd8c4; --card:#1c1c20; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans",
+                "Noto Sans JP",Roboto,Arial,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:48px 22px 96px}
+  header{border-bottom:1px solid var(--rule); padding-bottom:22px; margin-bottom:34px}
+  h1{font-size:26px; line-height:1.3; margin:0 0 8px}
+  h2{font-size:20px; margin:44px 0 12px; padding-top:8px}
+  h3{font-size:16px; margin:26px 0 6px}
+  p,li{color:var(--fg)}
+  .meta{color:var(--muted); font-size:14px; margin:0}
+  .lang{display:flex; gap:10px; margin-top:18px; flex-wrap:wrap}
+  .lang a{
+    display:inline-block; padding:6px 14px; border:1px solid var(--rule);
+    border-radius:999px; text-decoration:none; color:var(--fg); font-size:14px;
+  }
+  .lang a:hover{border-color:var(--accent)}
+  a{color:var(--accent)}
+  ul{padding-left:22px}
+  li{margin:6px 0}
+  table{border-collapse:collapse; width:100%; margin:16px 0; font-size:15px; display:block; overflow-x:auto}
+  th,td{border:1px solid var(--rule); padding:10px 12px; text-align:left; vertical-align:top}
+  th{background:var(--card); font-weight:600}
+  .note{
+    background:var(--card); border-left:3px solid var(--accent);
+    padding:14px 18px; margin:22px 0; border-radius:0 6px 6px 0; font-size:15px;
+  }
+  hr{border:0; border-top:1px solid var(--rule); margin:64px 0}
+  footer{margin-top:56px; padding-top:22px; border-top:1px solid var(--rule);
+         color:var(--muted); font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!--
+  2026-12-15 に Claude が下書きした（壁紙 Island のポリシーと同じ形）。公開前に人（法務を含む）が確かめる。
+  お問い合わせのアドレスは壁紙と同じものを仮に入れてある。ゲーム用に分けるなら差し替える。
+  公開したら URL を main.cpp の PRIVACY_POLICY_URL と Play Console に入れる。
+-->
+
+<header>
+  <h1>Privacy Policy — Tropical Island Life</h1>
+  <p class="meta">Developer: mojux &nbsp;·&nbsp; Package: com.mojux.game.island</p>
+  <p class="meta">Last updated: December 22, 2026</p>
+  <div class="lang"><a href="#en">English</a><a href="#ja">日本語</a></div>
+</header>
+
+<!-- ============================= ENGLISH ============================= -->
+<section id="en">
+
+<h2>1. Overview</h2>
+<p>
+  Tropical Island Life (“the App”) is a game for Android developed by mojux.
+  The App does not ask you to create an account, and the developer does not collect,
+  store or receive any personal information through it.
+</p>
+<p>
+  The App does, however, include third-party software (SDKs) for <strong>advertising</strong>
+  and <strong>analytics</strong> that collect certain data on their own. This policy explains
+  what those are and what you can do about them.
+</p>
+
+<h2>2. Data stored on your device</h2>
+<p>
+  Your game progress (coins, boat, upgrades, buildings, fish journal, goals, settings such as
+  volume, text size, language and notifications) and a record of the visitors you have seen are
+  saved in the App’s private storage on your device. The App also keeps a simple play record
+  (such as when the App was opened and how many nets were cast) on your device only, to help
+  balance the game; it is never uploaded by the App. Uninstalling the App deletes all of these.
+  None of this is stored on the developer’s servers, so the developer cannot restore your progress
+  if it is deleted (for example by uninstalling the App or choosing “Start Over”).
+</p>
+<p>
+  If Android backup is turned on for your Google account, Android may include your game progress
+  and visitor record in that backup so that you can restore them on a new device. This backup is
+  handled by Google under your Google account settings; the developer cannot access it.
+  The play record is not included.
+</p>
+<p>
+  The App reads the time on your device to choose the time of day, the weather and how long your
+  boat has been fishing. It does not use your location.
+</p>
+
+<h2>3. Notifications</h2>
+<p>
+  With your permission, the App schedules notifications on your device to let you know when your
+  boat is back in port, when your nets are ready, when the weather in the game changes, and when you
+  have not opened the App for a while. Notifications are scheduled locally, and the schedule is kept
+  on your device so that it can be restored after a restart; no data is sent for them. You can turn
+  them off in the App’s Settings or in Android’s settings.
+</p>
+
+<h2>4. Data collected by third parties</h2>
+<p>The App uses the following services. Each collects data under its own privacy policy.</p>
+
+<table>
+  <tr><th>Service</th><th>What it collects</th><th>Why</th></tr>
+  <tr>
+    <td>Google AdMob</td>
+    <td>Advertising ID, IP address (which gives an approximate location), device
+        information, and interactions with ads</td>
+    <td>To show and measure ads</td>
+  </tr>
+  <tr>
+    <td>Unity Ads (through AdMob mediation)</td>
+    <td>Advertising ID, IP address (which gives an approximate location), device
+        information, and interactions with ads</td>
+    <td>To show and measure ads</td>
+  </tr>
+  <tr>
+    <td>Firebase Analytics</td>
+    <td>App usage events collected automatically (such as app opens), events about how the game
+        is played (such as tutorial progress, casting nets, collecting the catch, buying items
+        with in-game coins, and requesting or finishing an ad), an app instance identifier, the
+        advertising ID where available, device model, OS version and approximate location derived
+        from the IP address</td>
+    <td>To understand how the App is played and improve it</td>
+  </tr>
+  <tr>
+    <td>Firebase Crashlytics</td>
+    <td>Crash reports (including crashes in the App’s native code), device model,
+        OS version and an installation identifier</td>
+    <td>To find and fix crashes</td>
+  </tr>
+</table>
+
+<p>
+  Google AdMob and Firebase are provided by Google. See
+  <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a>,
+  <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase’s privacy
+  information</a> and
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity’s
+  Game Player and App User Privacy Policy</a> for details on how they handle data.
+</p>
+
+<h3>Where ads appear</h3>
+<p>
+  The App shows only rewarded ads, and only when you choose to watch one by tapping a button
+  that offers a reward (for example, refilling fuel or doubling your catch).
+  No ads are shown unless you ask for them.
+</p>
+
+<h2>5. Personalized ads and your consent</h2>
+<p>
+  If you are in the European Economic Area, the United Kingdom or Switzerland, the App
+  shows a consent form provided by Google’s User Messaging Platform before ads are requested.
+  Your choice controls whether ads are personalized.
+</p>
+<p>
+  You can review or change that choice at any time: open the App’s <strong>Settings</strong>
+  (the gear button) and tap <strong>Open</strong> next to <strong>Ad Privacy Settings</strong>.
+  This item appears only in regions where the consent form applies.
+</p>
+<p>
+  Independently of the App, you can reset or delete your advertising identifier in
+  Android under <em>Settings → Privacy → Ads</em>. Doing so limits ad personalization
+  across all apps on the device.
+</p>
+
+<h2>6. Children</h2>
+<p>
+  The App is not directed at children and is not designed for use by children under 13.
+  The developer does not knowingly collect personal information from children.
+</p>
+
+<h2>7. International transfers</h2>
+<p>
+  The third-party services above may process data on servers located outside your country,
+  including in the United States.
+</p>
+
+<h2>8. Your rights and how to reach us</h2>
+<p>
+  Depending on where you live, you may have the right to request access to, correction
+  of, or deletion of data held about you. Because the developer does not hold your data
+  directly, such requests are generally directed to the providers of the services listed above.
+  If you have a question or a request concerning the App, contact:
+</p>
+<p><strong><a href="mailto:mojux.support+islandlife@gmail.com">mojux.support+islandlife@gmail.com</a></strong></p>
+
+<h2>9. Changes to this policy</h2>
+<p>
+  This policy may be updated when the App changes. The date at the top of this page shows
+  when it was last revised. Significant changes will be reflected here before they take
+  effect in the App.
+</p>
+
+</section>
+
+<hr>
+
+<!-- ============================= 日本語 ============================= -->
+<section id="ja" lang="ja">
+
+<h1>プライバシーポリシー — 南の島ライフ ― のんびり漁師の放置ゲーム</h1>
+<p class="meta">開発者: mojux ／ パッケージ: com.mojux.game.island</p>
+<p class="meta">最終更新日: 2026年12月22日</p>
+
+<h2>1. はじめに</h2>
+<p>
+  南の島ライフ ― のんびり漁師の放置ゲーム（以下「本アプリ」）は、mojux が開発する Android 向けのゲームです。
+  本アプリはアカウント登録を求めず、開発者が本アプリを通じて個人情報を収集・保存・受信することはありません。
+</p>
+<p>
+  ただし本アプリには、<strong>広告</strong>と<strong>アナリティクス（利用状況の分析）</strong>のために、
+  独自にデータを収集する第三者製のソフトウェア（SDK）が組み込まれています。
+  本ポリシーでは、その内容と、利用者が取れる対応を説明します。
+</p>
+
+<h2>2. 端末内に保存される情報</h2>
+<p>
+  ゲームの進み具合（コイン、漁船、強化、施設、図鑑、実績、音量・文字の大きさ・言語・通知などの設定）と、
+  出会った来訪者の記録は、端末内の本アプリ専用領域に保存されます。
+  また、ゲームの釣り合いを見直すための簡単な遊びの記録（アプリを開いた時刻や網を投げた回数など）も
+  端末内にのみ保存し、本アプリがこれを送信することはありません。
+  アプリを削除すると、これらはすべて消えます。
+  開発者のサーバーには保存していないため、アプリの削除や「はじめからにする」で消えた進み具合を、開発者が元に戻すことはできません。
+</p>
+<p>
+  Google アカウントで Android のバックアップを有効にしている場合、機種変更の際に復元できるよう、
+  Android がゲームの進み具合と来訪者の記録をバックアップに含めることがあります。このバックアップは
+  Google アカウントの設定に基づいて Google が扱うもので、開発者は見ることができません。遊びの記録は含まれません。
+</p>
+<p>
+  本アプリは、時間帯・天気・漁船が漁に出ていた時間を決めるために、端末の時刻を読みます。位置情報は使いません。
+</p>
+
+<h2>3. 通知</h2>
+<p>
+  許可いただいた場合、漁船が港に戻ったこと、網が満タンになったこと、ゲーム内の天気が変わったことのお知らせと、
+  しばらく本アプリを開いていないときのお知らせを、端末内で予約します。
+  予約の内容は、端末の再起動後に作り直せるよう、端末内に保存します。
+  通知のためにデータを送信することはありません。通知は本アプリの設定、または Android の設定からオフにできます。
+</p>
+
+<h2>4. 第三者が収集する情報</h2>
+<p>本アプリは以下のサービスを利用しています。収集はそれぞれのプライバシーポリシーに基づきます。</p>
+
+<table>
+  <tr><th>サービス</th><th>収集される情報</th><th>目的</th></tr>
+  <tr>
+    <td>Google AdMob</td>
+    <td>広告 ID、IP アドレス（これに基づくおおよその位置）、端末情報、広告への操作</td>
+    <td>広告の配信と効果測定</td>
+  </tr>
+  <tr>
+    <td>Unity Ads（AdMob のメディエーション経由）</td>
+    <td>広告 ID、IP アドレス（これに基づくおおよその位置）、端末情報、広告への操作</td>
+    <td>広告の配信と効果測定</td>
+  </tr>
+  <tr>
+    <td>Firebase Analytics</td>
+    <td>自動で収集される利用イベント（アプリの起動など）、ゲームの遊ばれ方に関するイベント
+        （チュートリアルの進み具合、網を投げたこと、獲物の受け取り、ゲーム内のコインでの買い物、広告の要求と視聴完了など）、
+        アプリインスタンス ID、広告 ID（利用できる場合）、端末モデル、OS バージョン、IP アドレスに基づくおおよその位置</td>
+    <td>遊ばれ方の把握と改善</td>
+  </tr>
+  <tr>
+    <td>Firebase Crashlytics</td>
+    <td>クラッシュレポート（本アプリのネイティブコードでのクラッシュを含む）、端末モデル、
+        OS バージョン、インストール ID</td>
+    <td>不具合の発見と修正</td>
+  </tr>
+</table>
+
+<p>
+  Google AdMob と Firebase は Google が提供するサービスです。取り扱いの詳細は
+  <a href="https://policies.google.com/privacy?hl=ja" rel="noopener">Google のプライバシー ポリシー</a>、
+  <a href="https://firebase.google.com/support/privacy?hl=ja" rel="noopener">Firebase のプライバシー情報</a>、
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity のプライバシーポリシー（ゲームプレイヤー・アプリ利用者向け）</a>
+  をご確認ください。
+</p>
+
+<h3>広告が表示される場面</h3>
+<p>
+  本アプリが表示するのはリワード広告（見るとゲーム内の特典がもらえる広告）だけです。
+  「広告を見て燃料を満タンにする」「獲物を 2 倍にする」などのボタンを利用者が押したときにだけ表示し、
+  それ以外の場面で広告が表示されることはありません。
+</p>
+
+<h2>5. パーソナライズ広告と同意</h2>
+<p>
+  欧州経済領域・英国・スイスにお住まいの場合、広告を読み込む前に Google の
+  User Messaging Platform による同意フォームが表示されます。ここでの選択により、
+  広告をパーソナライズするかどうかが決まります。
+</p>
+<p>
+  選択内容はいつでも変更できます。本アプリの<strong>設定</strong>（歯車のボタン）を開き、
+  <strong>広告のプライバシー設定</strong> の「開く」をタップしてください。この項目は、同意フォームの対象となる地域でのみ表示されます。
+</p>
+<p>
+  本アプリとは別に、Android の <em>設定 → プライバシー → 広告</em> から広告 ID を
+  リセット・削除することもできます。この操作は端末上のすべてのアプリに適用されます。
+</p>
+
+<h2>6. お子様の利用について</h2>
+<p>
+  本アプリは子供向けに作られたものではなく、13 歳未満の方の利用を想定していません。
+  開発者が、お子様の個人情報を意図的に収集することはありません。
+</p>
+
+<h2>7. 国外へのデータ移転</h2>
+<p>
+  上記の第三者サービスでは、日本国外（米国を含む）のサーバーでデータが処理される場合があります。
+</p>
+
+<h2>8. 利用者の権利とお問い合わせ</h2>
+<p>
+  お住まいの地域によっては、保有されているデータへのアクセス・訂正・削除を
+  請求する権利が認められる場合があります。開発者が直接データを保有していないため、
+  上記サービスに関する請求は原則として各サービスの提供者が窓口となります。
+  本アプリについてのご質問・ご要望は、以下までご連絡ください。
+</p>
+<p><strong><a href="mailto:mojux.support+islandlife@gmail.com">mojux.support+islandlife@gmail.com</a></strong></p>
+
+<h2>9. 本ポリシーの変更</h2>
+<p>
+  本アプリの変更に伴い、本ポリシーを更新することがあります。最終更新日はページ上部に
+  記載しています。重要な変更については、アプリへの反映に先立ってこのページに掲載します。
+</p>
+
+</section>
+
+<footer>
+  <p>© mojux</p>
+</footer>
+
+</div>
+</body>
+</html>
